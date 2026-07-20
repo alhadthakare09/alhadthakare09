@@ -83,44 +83,31 @@ Savitribai Phule Pune University
 
 ### 🏕️ MCF Camp Management System
 
-✔ ASP.NET Core
-
-✔ SQL Server
-
-✔ Razorpay Integration
-
-✔ JWT Authentication
-
-✔ Role Based Access
+- ASP.NET Core
+- SQL Server
+- Razorpay Integration
+- JWT Authentication
+- Role Based Access
 
 ---
 
 ### 🩺 Expert Second Opinion Platform
 
-✔ React.js
-
-✔ ASP.NET Core
-
-✔ SQL Server
-
-✔ Secure REST APIs
-
-✔ Role Based Access
+- React.js
+- ASP.NET Core
+- SQL Server
+- Secure REST APIs
+- Role Based Access
 
 ---
 
 ### 🔔 Notification Engine
 
-✔ Firebase Push Notifications
-
-✔ ASP.NET Core
-
-✔ SQL Server
-
-✔ React.js
-
-✔ Clean Architecture
-
+- Firebase Push Notifications
+- ASP.NET Core
+- SQL Server
+- React.js
+- Clean Architecture
 ---
 
 
