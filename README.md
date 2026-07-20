@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Alhad Thakare
+# Hi , I'm Alhad Thakare
 
 ### Junior .NET Developer | ASP.NET Core | C# | React.js | SQL Server
 
@@ -133,11 +133,3 @@ Savitribai Phule Pune University
 📍 Pune, Maharashtra
 
 ---
-
-<div align="center">
-
-### ⭐ Thanks for visiting my profile ⭐
-
-<img src="https://komarev.com/ghpvc/?username=alhadthakare09&label=Profile%20Views&color=0e75b6&style=flat"/>
-
-</div>
